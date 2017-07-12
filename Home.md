@@ -30,12 +30,12 @@ Usage: fastgen [options]
 3. Mention the number of records to be generated . Say 1000
 4. If you want the dataset to be generated based on custom input sample, then create a file say `person.conf` with the following content
 `dataset.Person.firstName="/home/sa/sample/person.data"`
-The `person.data` file must contain only first names in this case separated by new line like 
+
+The `person.data` file must contain only first names separated by new line. See below
 ```
 Nathan
 John
 Jonson
-Jensely
 Amar
 Ahmad
 ```
