@@ -5,14 +5,14 @@ Fastgen is a tool to generate random data set for varied use cases like during f
 Download the latest jar from the [release page](https://github.com/amezng/fastgen/releases). Once downloaded the, use the `java -jar /path/to/fastgen-<version>.jar` command to trigger the program.
 The following usage options would be displayed.
 ```bash
-fastgen 0.1.0
+fastgen 0.2.1
 Usage: fastgen [options]
 
-  --template <json-template>  Json template file path
-  --out <output-file>         output path is a required file property
-  --config <dataset-config>   Dataset configuration file path
+  --template <json-template>  Template file path
+  --out <uri>                 Output URI
+  --config <config>           Dataset configuration file path
   --rows <Number of records>  Number of samples to be generated
-  --help                      prints this usage text
+  --help                      Prints the usage.
 
 ```
 
@@ -26,7 +26,7 @@ Usage: fastgen [options]
 	"email" : "${Contact.email}"
 }
 ```
-2. Mention the output path for the generated data set. Say (/home/sa/data.json)
+2. Mention the output uri of the Sink, where the generated data needs to be stored. Refer [Sink](Using-Sink) for more details.
 3. Mention the number of records to be generated . Say 1000
 4. If you want the dataset to be generated based on custom input sample, then create a file say `person.conf` with the following content
 `dataset.Person.firstName="/home/sa/sample/person.data"`
@@ -43,7 +43,7 @@ Ahmad
 ```
 java -jar fast-gen-<version>.jar \
 --template /home/sa/template.json \
---out /home/sa/data.json \
+--out file:/home/sa/data.json \
 --rows 1000 \
 --config /home/sa/person.conf
 ```
