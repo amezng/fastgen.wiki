@@ -6,9 +6,11 @@ A Sink is a configurable data storage for the random data set generated. Each **
  **URI** : `file:/path/to/output/data.out`
 
 #### MongoDB
- **URI** : `mongodb://<hostname>/<database>/<collection>'
- **example** : `mongodb://localhost/randomDB/dataset`
+**URI** : `mongodb://<hostname>/<database>/<collection>`
+ 
+**example** : `mongodb://localhost/randomDB/dataset`
 
 #### RabbitMQ
- **URI** : `rabbit://<hostname>/<virtualhost/<exchange>?user=<username>?password=<password>?routingKey=<routeKey>`
- **example** `rabbit://10.20.30.40/mobile/crashes?user=guest?password=guest?routingKey=event.crashed`
+**URI** : `rabbit://<hostname>/<virtualhost/<exchange>?user=<username>?password=<password>?routingKey=<routeKey>`
+
+**example** `rabbit://10.20.30.40/mobile/crashes?user=guest?password=guest?routingKey=event.crashed`
